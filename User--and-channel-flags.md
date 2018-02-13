@@ -14,4 +14,6 @@ p	pinned	Send the pinned message for the Telegram chat to IRC channels if a user
 t	topic	Send notice to Telegram if the topic of an IRC channel is changed
 m	mode	Send notice to Telegram if the mode of an IRC channel is changed
 s	sync	Set title/description of the Telegram group to the same topic of the corresponding IRC channel
+w	welcome	Send a public welcome message to the Telegram group if a new user joins the group
+W	welcome	Send a private welcome message to the new participant if a new user joins the group
 ```
